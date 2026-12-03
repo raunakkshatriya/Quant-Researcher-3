@@ -1,6 +1,6 @@
 # Daily monitor
 
-- Last final price bar used: **2026-12-01** (job ran 2026-12-02 17:52 UTC)
+- Last final price bar used: **2026-12-03** (job ran 2026-12-03 21:51 UTC)
 - Paper tracking: every book = $100 at the close of 2026-11-20, then followed forward. Books start already holding their positions (no entry cost), like the backtests.
 - Status: **OK**
 
@@ -8,17 +8,17 @@
 
 | Book | As of | Paper NAV | Positions | Invested | Turnover vs previous log |
 |---|---|---|---|---|---|
-| Momentum | 2026-12-01 | $115.97 | 10 | 100% | 0.0% |
-| Trend / risk parity | 2026-12-01 | $104.52 | 1 | 37% | 0.0% |
-| SMA trend filter | 2026-12-01 | $102.34 | 28 | 57% | 3.1% |
-| FX carry | 2026-12-01 | $99.99 | 6 | 0% | 0.0% |
+| Momentum | 2026-12-03 | $119.86 | 10 | 100% | 0.0% |
+| Trend / risk parity | 2026-12-03 | $104.80 | 1 | 37% | 0.0% |
+| SMA trend filter | 2026-12-03 | $103.09 | 30 | 61% | 4.1% |
+| FX carry | 2026-12-03 | $100.37 | 6 | 0% | 0.0% |
 
 ## Target weights for the next trading day (top 10 per book)
 
 - **Momentum**: MU 10.0%, AMD 10.0%, XOM 10.0%, INTC 10.0%, CVX 10.0%, LRCX 10.0%, AMAT 10.0%, DELL 10.0%, PANW 10.0%, TXN 10.0%
 - **Trend / risk parity**: VNQ 37.2%
-- **SMA trend filter**: AAPL 2.0%, MSFT 2.0%, AMZN 2.0%, META 2.0%, TSLA 2.0%, LLY 2.0%, JPM 2.0%, WMT 2.0%, AMD 2.0%, V 2.0%
-  - since previous log: entered AMD, JPM; exited PM
+- **SMA trend filter**: AAPL 2.0%, MSFT 2.0%, AMZN 2.0%, META 2.0%, TSLA 2.0%, LLY 2.0%, WMT 2.0%, AMD 2.0%, V 2.0%, JNJ 2.0%
+  - since previous log: entered CSCO, DELL, PM; exited JPM
 - **FX carry**: GBP 16.7%, JPY -16.7%, CHF -16.7%, AUD 16.7%, NOK 16.7%, SEK -16.7%
 
 ---
