@@ -1,6 +1,6 @@
 # Daily monitor
 
-- Last final price bar used: **2026-12-29** (job ran 2026-12-30 03:01 UTC)
+- Last final price bar used: **2026-12-30** (job ran 2026-12-31 03:06 UTC)
 - Paper tracking: every book = $100 at the close of 2026-11-20, then followed forward. Books start already holding their positions (no entry cost), like the backtests.
 - Status: **OK**
 
@@ -8,10 +8,10 @@
 
 | Book | As of | Paper NAV | Positions | Invested | Turnover vs previous log |
 |---|---|---|---|---|---|
-| Momentum | 2026-12-29 | $115.51 | 10 | 100% | 0.0% |
-| Trend / risk parity | 2026-12-29 | $106.03 | 1 | 37% | 0.0% |
-| SMA trend filter | 2026-12-29 | $103.09 | 30 | 61% | 0.0% |
-| FX carry | 2026-12-29 | $100.76 | 6 | 0% | 0.0% |
+| Momentum | 2026-12-30 | $114.43 | 10 | 100% | 0.0% |
+| Trend / risk parity | 2026-12-30 | $105.50 | 1 | 37% | 0.0% |
+| SMA trend filter | 2026-12-30 | $102.81 | 30 | 61% | 0.0% |
+| FX carry | 2026-12-30 | $100.74 | 6 | 0% | 0.0% |
 
 ## Target weights for the next trading day (top 10 per book)
 
