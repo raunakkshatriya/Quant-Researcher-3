@@ -1,6 +1,6 @@
 # Daily monitor
 
-- Last final price bar used: **2026-12-31** (job ran 2027-01-01 03:16 UTC)
+- Last final price bar used: **2026-12-31** (job ran 2027-01-02 02:56 UTC)
 - Paper tracking: every book = $100 at the close of 2026-11-20, then followed forward. Books start already holding their positions (no entry cost), like the backtests.
 - Status: **OK**
 
